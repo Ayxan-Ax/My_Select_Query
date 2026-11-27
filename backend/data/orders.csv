@@ -1,0 +1,31 @@
+order_id,user_id,item,price
+101,1,Laptop,1200
+102,1,Mouse,25
+103,2,Phone,800
+104,3,Monitor,350
+105,3,Keyboard,75
+106,1,Headphones,150
+107,2,Tablet,600
+108,4,Smartwatch,250
+109,5,Camera,900
+110,5,Tripod,45
+111,6,Desk Lamp,30
+112,7,Microphone,120
+113,8,Backpack,85
+114,9,External Hard Drive,110
+115,10,Gaming Chair,210
+116,4,USB-C Hub,40
+117,6,Bluetooth Speaker,95
+118,7,Webcam,80
+119,8,Power Bank,35
+120,9,Graphic Tablet,310
+121,10,Mechanical Keyboard,130
+122,2,Wireless Mouse,45
+123,3,27-inch Monitor,420
+124,5,Camera Lens,550
+125,1,Docking Station,180
+126,6,Standing Desk,450
+127,7,Noise Canceling Earbuds,160
+128,8,Laptop Stand,50
+129,9,Portable SSD 1TB,140
+130,10,Ergonomic Mouse,65
